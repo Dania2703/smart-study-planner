@@ -14,7 +14,6 @@ A comprehensive, full-stack study planning application that revolutionizes how s
 ### 📚 Course Management
 - **Course Creation**: Add courses with custom colors and descriptions
 - **Progress Tracking**: Monitor study time and completion rates
-- **Exam Scheduling**: Set and track important exam dates
 
 ### ✅ Advanced Task Management
 - **Smart Prioritization**: Four-level priority system (low, medium, high, urgent)
@@ -28,29 +27,14 @@ A comprehensive, full-stack study planning application that revolutionizes how s
 - **Weekly Views**: Comprehensive schedule visualization
 - **Time Slot Management**: Flexible time block allocation
 
-### 📊 Advanced Analytics
-- **Study Statistics**: Comprehensive tracking of study hours and patterns
-- **Progress Visualization**: Charts and graphs showing academic progress
-- **Performance Insights**: Detailed analytics on productivity and focus
-- **Goal Tracking**: Set and monitor academic goals
-
-### 🎮 Gamification Elements
-- **Achievement System**: Unlock badges for study milestones
-- **Streak Tracking**: Monitor daily study consistency
-- **Points & Levels**: Earn points and level up through studying
-- **Progress Rewards**: Celebrate academic achievements
-
 ### ⏱️ Study Session Tracking
 - **Real-time Timers**: Built-in Pomodoro-style study sessions
-- **Focus Scoring**: Rate and track focus levels during study
 - **Session Notes**: Add notes and reflections to study sessions
 - **Automatic Logging**: Track actual vs planned study time
 
 ### 📈 Performance Dashboard
 - **Real-time Stats**: Live updates on study progress
-- **Weekly Analytics**: Detailed weekly performance reports
 - **Course Progress**: Individual course completion tracking
-- **Productivity Metrics**: Focus scores and efficiency tracking
 
 ## 🛠️ Technology Stack
 
@@ -140,6 +124,9 @@ smart-study-planner-enhanced/
    ```
 
 3. **Start the backend server**
+
+   For simplicity, you can run "run-smartstudy", or manually run the commands with two terminals:
+   
    ```bash
    python -m uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
    ```
@@ -195,16 +182,7 @@ Once both servers are running:
 - Generate weekly schedules based on your courses and tasks
 - AI considers deadlines, priorities, and available time
 - Adaptive scheduling that learns from your patterns
-
-#### Analytics Dashboard
-- View comprehensive study statistics
-- Track streaks, hours studied, and task completion
-- Monitor course progress and performance trends
-
-#### Goal Setting
-- Set SMART academic goals
-- Track progress with visual indicators
-- Celebrate achievements and milestones
+  
 
 ## 🔧 API Endpoints
 
@@ -381,10 +359,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Tailwind CSS**: For the utility-first CSS framework
 - **shadcn/ui**: For the beautiful UI components
 - **Lucide**: For the consistent icon system
-
-## 📞 Support
-
-For support, email support@smartstudyplanner.com or join our Discord community.
 
 ## 🔮 Roadmap
 
